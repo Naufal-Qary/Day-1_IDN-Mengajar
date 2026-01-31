@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="profile-section">
+            <h1>Halo, Nama saya Abqory</h1>
+            <p> <em>Santri Jago Ngoding</em></p>
+            <img src="Soeharto.jpg" alt="Foto Profil" class="profile-img">
+            <p>
+                Selamat Datang di website saya. Saya adalah
+                Abqary. Seorang santri yang sedang belajar
+                ngoding bersama Bang Farid dan Bang Ryu
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="about">
+            <h2>Tentang saya</h2>
+            <h3>Daftar hobi</h3>
+            <ul class="daftar">
+                <li>Membaca</li>
+                <li>Menulis</li>
+                <li>Bersepeda</li>
+                <li>Ngoding</li>
+            </ul>
+            <h3>Skill Dasar</h3>
+            <table border="1" cellpadding="10" cellspacing="0" >
+                <thead>
+                    <tr>
+                        <th>Skill</th>
+                        <th>Tingkat</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Pemula</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Pemula</td>
+                    </tr>
+                    <tr>
+                        <td>JS</td>
+                        <td>Pemula</td>
+                    </tr>
+                    <tr>
+                        <td>Turu</td>
+                        <td>Jagoan</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Hubungi Saya</h2>
+            <p>Silahkan tinggalkan pesan</p>
+
+            <form action="#">
+                <div class="form-group">
+                    <label for="name">Nama:</label>
+                        <input type="text" id="home" name="nama" placeholder="Nama Anda..."><br>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                        <input type="text" id="email" name="email" placeholder="Email Anda"><br>
+                </div>
+                <div class="form group">
+                    <label for="message">Pesan:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Eh.. Kalo Lu Bingung Tanya Gua Ya"></textarea><br>
+                </div>
+
+                <button type="submit">Kirim Pesan</button>
+            </form>
+            
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Abqory. Dibuat buat latihan HTML & CSS.</p>
+    </footer>
+</body>
+
+</html>
